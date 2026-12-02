@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://darkghost007.github.io/m-projekt/sitemap.xml
