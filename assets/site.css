@@ -368,3 +368,6 @@ p { margin: 0 0 1em; }
 @keyframes tab0 { 0% { background: var(--accent-soft); color: var(--accent); } 46% { background: var(--card2); color: var(--text2); } 96% { background: var(--accent-soft); color: var(--accent); } }
 @keyframes tab1 { 0% { background: var(--card2); color: var(--text2); } 46% { background: var(--accent-soft); color: var(--accent); } 96% { background: var(--card2); color: var(--text2); } }
 @keyframes tick { from { transform: scale(0); } }
+.store-badge { display: inline-block; line-height: 0; }
+.store-badge img { height: 50px; width: auto; display: block; }
+.store-badge:hover { opacity: 0.88; }
